@@ -13,6 +13,11 @@ For more info run `./install.sh -h`
 
 ## Supported Targets:
 
+### Linux (glibc)
+
+- x86_64-unknown-linux-gnu
+- aarch64-unknown-linux-gnu
+
 ### FreeBSD:
 - x86_64-unknown-freebsd15.1
 - aarch64-unknown-freebsd15.1
