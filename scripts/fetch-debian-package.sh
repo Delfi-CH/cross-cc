@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ARCHITECTURES=("amd64" "arm64" "i386")
+ARCHITECTURES=("amd64" "arm64" "i386" "riscv64")
 RELEASES=("trixie" "bookworm")
 BASE=https://deb.debian.org/debian
 
